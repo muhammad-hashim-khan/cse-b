@@ -5,6 +5,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { CollegeHeaderSection } from './components/CollegeHeaderSection';
 import { ProjectsGallery } from './components/ProjectsGallery';
+import { ShowcasePhotoSection } from './components/ShowcasePhotoSection';
 import { AchievementsSection } from './components/AchievementsSection';
 import { Footer } from './components/Footer';
 import { ConvocationRsvpModal } from './components/ConvocationRsvpModal';
@@ -257,8 +258,13 @@ export default function App() {
             />
           </LayeredRevealCurtain>
 
-          {/* Depth 4: Thank You Finale */}
+          {/* Depth 4: Full-Page Image Placeholder */}
           <LayeredRevealCurtain layerIndex={4}>
+            <ShowcasePhotoSection />
+          </LayeredRevealCurtain>
+
+          {/* Depth 5: Thank You Finale */}
+          <LayeredRevealCurtain layerIndex={5}>
             <AchievementsSection />
           </LayeredRevealCurtain>
         </main>

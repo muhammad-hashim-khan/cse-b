@@ -86,6 +86,12 @@ export const Navbar: React.FC<NavbarProps> = ({
             Projects
           </a>
           <a
+            href="#showcase-photo"
+            className="hover:text-[#F1EDE4] transition-colors whitespace-nowrap shrink-0"
+          >
+            Gallery
+          </a>
+          <a
             href="#thank-you"
             className="hover:text-[#F1EDE4] transition-colors whitespace-nowrap shrink-0"
           >
@@ -195,6 +201,13 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="min-h-[44px] flex items-center text-base font-display text-[#F1EDE4] hover:text-[#e5c158] active:scale-[0.98] transition-transform"
             >
               Projects
+            </a>
+            <a
+              href="#showcase-photo"
+              onClick={() => setMobileMenuOpen(false)}
+              className="min-h-[44px] flex items-center text-base font-display text-[#F1EDE4] hover:text-[#e5c158] active:scale-[0.98] transition-transform"
+            >
+              Gallery
             </a>
             <a
               href="#thank-you"

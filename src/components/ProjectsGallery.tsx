@@ -283,7 +283,7 @@ export const ProjectsGallery: React.FC<ProjectsGalleryProps> = ({
 
   const jumpToAdjacentSection = useCallback(
     (direction: 'prev' | 'next') => {
-      const targetId = direction === 'prev' ? 'college-header' : 'thank-you';
+      const targetId = direction === 'prev' ? 'college-header' : 'showcase-photo';
       const el = document.getElementById(targetId);
       if (!el) return;
 
@@ -668,8 +668,8 @@ export const ProjectsGallery: React.FC<ProjectsGalleryProps> = ({
           <button
             type="button"
             onClick={() => jumpToAdjacentSection('next')}
-            aria-label="Jump directly to Thank You section"
-            title="Move to next section (Thank You)"
+            aria-label="Jump directly to Featured Image section"
+            title="Move to next section (Featured Image)"
             className="min-h-[44px] lg:min-h-[34px] px-3 rounded-lg bg-white/[0.05] hover:bg-white/[0.12] border border-white/12 text-[11px] font-mono-tabular uppercase tracking-wider text-[#cbd5e1] hover:text-white flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap"
           >
             <span>Next Section</span>

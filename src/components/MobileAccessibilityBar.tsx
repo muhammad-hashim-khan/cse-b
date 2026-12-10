@@ -209,8 +209,15 @@ export const MobileAccessibilityBar: React.FC = () => {
                 </button>
                 <button
                   type="button"
-                  onClick={() => jumpToSection('thank-you', 'Thank You')}
+                  onClick={() => jumpToSection('showcase-photo', 'Featured Image')}
                   className="min-h-[44px] px-2.5 rounded-lg bg-white/5 hover:bg-white/12 active:scale-95 border border-white/12 text-xs text-left text-[#F1EDE4] truncate focus-visible:outline-2 focus-visible:outline-[#e5c158] transition-transform cursor-pointer"
+                >
+                  Gallery
+                </button>
+                <button
+                  type="button"
+                  onClick={() => jumpToSection('thank-you', 'Thank You')}
+                  className="col-span-2 min-h-[44px] px-2.5 rounded-lg bg-white/5 hover:bg-white/12 active:scale-95 border border-white/12 text-xs text-left text-[#F1EDE4] truncate focus-visible:outline-2 focus-visible:outline-[#e5c158] transition-transform cursor-pointer"
                 >
                   Thank You
                 </button>
